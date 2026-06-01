@@ -5,7 +5,7 @@ tags: [CV, CNN, VGG, ResNet, EfficientNet]
 category: AI
 categories:
   - AI
-cover: /img/ai/emotion_recognition.png
+cover: /img/ai/emotion_recognition.jpg
 comments: true
 ---
 
@@ -17,5 +17,5 @@ comments: true
 
 <br>
 
-![emotion_recognition.png](/img/ai/emotion_recognition.png)_FER&FER+_
+![emotion_recognition.jpg](/img/ai/emotion_recognition.jpg)_FER&FER+_
 

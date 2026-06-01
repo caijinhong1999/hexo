@@ -5,7 +5,7 @@ tags: [hexo, async, npm, nodejs, racknerd, namecheap, docker, nginx, linux]
 category: IT
 categories:
   - IT
-cover: /img/it/personal_website_hexo.png
+cover: /img/it/personal_website_hexo.jpg
 comments: true
 ---
 
@@ -19,16 +19,16 @@ comments: true
 # 1. 网站搭建
 参考这两篇
 https://hexo.io/zh-cn/
-![personal_website_hexo](/img/it/personal_website_hexo.png)
+![personal_website_hexo](/img/it/personal_website_hexo.jpg)
 https://hexo-theme-async.imalun.com/
-![personal_website_async](/img/it/personal_website_async.png)
+![personal_website_async](/img/it/personal_website_async.jpg)
 # 2. 申请服务器
 https://www.racknerd.com/
-![personal_website_racknerd](/img/it/personal_website_racknerd.png)
+![personal_website_racknerd](/img/it/personal_website_racknerd.jpg)
 racknerd经常有活动，点这个10$/year就行
 # 3. 申请域名
 https://www.namecheap.com/domains/
-![personal_website_namecheap](/img/it/personal_website_namecheap.png)
+![personal_website_namecheap](/img/it/personal_website_namecheap.jpg)
 namecheap申请可以多次选择，有很多域名4$/year左右，价格美丽~
 申请号后记得在dashboard绑定服务器ID
 

@@ -5,7 +5,7 @@ tags: [舵机, wifi通信, 多语种交互, ESP32, 主控板, 舵机, 显示屏,
 category: robotics
 categories:
   - robotics
-cover: /img/robotics/otto_ai.png
+cover: /img/robotics/otto_ai.jpg
 comments: true
 ---
 
@@ -24,7 +24,7 @@ comments: true
   </div>
   <div class="col-lg-12"><!-- video -->
     <div class="trm-video trm-scroll-animation">
-      <div class="trm-video-content trm-overlay"><img src="/img/robotics/otto_ai.png" alt="video-cover">
+      <div class="trm-video-content trm-overlay"><img src="/img/robotics/otto_ai.jpg" alt="video-cover">
         <div class="trm-button-puls"></div>
         <a href="https://www.bilibili.com/video/BV1FUWqzUE2L" class="trm-play-button" target="_blank"><i class="fas fa-play"></i></a></div>
     </div>

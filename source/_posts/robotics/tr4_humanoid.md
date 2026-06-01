@@ -5,7 +5,7 @@ tags: [GUI, LLM, DeepSeek-V3.2-Exp, IK, PinkIK, DLS, WebSocket, Isaac Sim, usdf,
 category: robotics
 categories:
   - robotics
-cover: /img/robotics/tr4_humanoid.png
+cover: /img/robotics/tr4_humanoid.jpg
 comments: true
 ---
 
@@ -78,7 +78,7 @@ _全链路打通 + 实时交互 + 大模型规划 + 逆运动学IK算法 + 自�
   </div>
   <div class="col-lg-12"><!-- video -->
     <div class="trm-video trm-scroll-animation">
-      <div class="trm-video-content trm-overlay"><img src="/img/robotics/tr4_humanoid.png" alt="video-cover">
+      <div class="trm-video-content trm-overlay"><img src="/img/robotics/tr4_humanoid.jpg" alt="video-cover">
         <div class="trm-button-puls"></div>
         <a href="https://www.bilibili.com/video/BV1ZMyHBaEgH/" class="trm-play-button" target="_blank"><i class="fas fa-play"></i></a></div>
     </div>

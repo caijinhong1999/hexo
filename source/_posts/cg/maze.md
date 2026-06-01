@@ -5,7 +5,7 @@ tags: [UE5, C++]
 category: CG
 categories:
   - CG
-cover: /img/cg/maze.png
+cover: /img/cg/maze.jpg
 comments: true
 ---
 
@@ -23,5 +23,5 @@ A Simple Maze Game. You can use mouse control the box move, you can also use W S
 
 <br>
 
-![maze](/img/cg/maze.png)
+![maze](/img/cg/maze.jpg)
 

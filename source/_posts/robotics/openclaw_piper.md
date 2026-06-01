@@ -5,7 +5,7 @@ tags: [Openclaw, Piper, Orbbec, CAN, ROS2, Rviz, yoloV8, VLA, ACT, Diffusion Pol
 category: robotics
 categories:
   - robotics
-cover: /img/robotics/piper.png
+cover: /img/robotics/piper.jpg
 comments: true
 ---
 
@@ -93,13 +93,13 @@ PSO优化抓取点
   </div>
   <div class="col-lg-12"><!-- video -->
     <div class="trm-video trm-scroll-animation">
-      <div class="trm-video-content trm-overlay"><img src="/img/robotics/piper.png" alt="video-cover">
+      <div class="trm-video-content trm-overlay"><img src="/img/robotics/piper.jpg" alt="video-cover">
         <div class="trm-button-puls"></div>
         <a href="https://www.bilibili.com/video/BV1VTQ7BAELY/" class="trm-play-button" target="_blank"><i class="fas fa-play"></i></a></div>
     </div>
     <!-- video end --></div>
 </div>
 
-![openclaw.png](/img/robotics/openclaw.png)_OpenClaw_
-![handeye_calibration_ros.png](/img/robotics/handeye_calibration_ros.png)_handeye calibration ros，手眼标定法_
-![PSO.png](/img/robotics/PSO.png)_Particle Swarm Optimization，粒子群优化算法_
+![openclaw.jpg](/img/robotics/openclaw.jpg)_OpenClaw_
+![handeye_calibration_ros.jpg](/img/robotics/handeye_calibration_ros.jpg)_handeye calibration ros，手眼标定法_
+![PSO.jpg](/img/robotics/PSO.jpg)_Particle Swarm Optimization，粒子群优化算法_

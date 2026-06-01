@@ -5,7 +5,7 @@ tags: [Speechmatics, Aruze, WebSocket, FastAPI, VAD, ASR, TTS]
 category: AI
 categories:
   - AI
-cover: /img/ai/systemX.png
+cover: /img/ai/systemX.jpg
 comments: true
 ---
 
@@ -17,11 +17,11 @@ comments: true
 
 <div class="row">
   <div class="col-lg-12"><!-- title -->
-    <h5 class="trm-mb-40 trm-mt-20 trm-title-with-divider">bilibili效果展示<span data-number="0120"></span></h5>
+    <h5 class="trm-mb-40 trm-mt-20 trm-title-with-divider">bilibili效果展示<span data-number="20260120"></span></h5>
   </div>
   <div class="col-lg-12"><!-- video -->
     <div class="trm-video trm-scroll-animation">
-      <div class="trm-video-content trm-overlay"><img src="/img/ai/systemX.png" alt="video-cover">
+      <div class="trm-video-content trm-overlay"><img src="/img/ai/systemX.jpg" alt="video-cover">
         <div class="trm-button-puls"></div>
         <a href="https://www.bilibili.com/video/BV1nEk7BpEEF/" class="trm-play-button" target="_blank"><i class="fas fa-play"></i></a></div>
     </div>

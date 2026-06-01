@@ -5,7 +5,7 @@ tags: [舵机, 串口通信, 动态表情, STM32, 主控板, 传感器版, 舵�
 category: robotics
 categories:
   - robotics
-cover: /img/robotics/electronbot.png
+cover: /img/robotics/electronbot.jpg
 comments: true
 ---
 
@@ -30,7 +30,7 @@ USB3300 高速USB通讯芯片
   </div>
   <div class="col-lg-12"><!-- video -->
     <div class="trm-video trm-scroll-animation">
-      <div class="trm-video-content trm-overlay"><img src="/img/robotics/electronbot.png" alt="video-cover">
+      <div class="trm-video-content trm-overlay"><img src="/img/robotics/electronbot.jpg" alt="video-cover">
         <div class="trm-button-puls"></div>
         <a href="https://www.bilibili.com/video/BV16UWqzmEgn/" class="trm-play-button" target="_blank"><i class="fas fa-play"></i></a></div>
     </div>
