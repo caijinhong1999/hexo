@@ -5,7 +5,7 @@ tags: [Linux, Ubuntu, RackNerd, VPN, OpenVPN, Forward Proxy]
 category: VM
 categories:
   - VM
-cover: /img/vm/openVPN.png
+cover: /img/vm/openVPN.jpg
 published: true
 comments: true
 ---

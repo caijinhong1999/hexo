@@ -5,7 +5,7 @@ tags: [Linux, Ubuntu, VPN, Xray, VLESS, REALITY, v2rayN]
 category: VM
 categories:
   - VM
-cover: /img/vm/v2rayN.png
+cover: /img/vm/v2rayN.jpg
 published: true
 comments: true
 ---
