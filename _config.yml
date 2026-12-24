@@ -14,8 +14,8 @@ timezone: 'Asia/Shanghai'
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
 
-url: https://caijinhong1999.github.io/hexo     # url: https://jinhongcai.work
-root: /hexo/      
+url: https://caijinhong1999.github.io     # url: https://jinhongcai.work
+# root: /hexo/      
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
