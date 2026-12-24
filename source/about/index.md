@@ -5,7 +5,7 @@ layout: page
 banner:
   type: video
   bgurl: https://cdn.moji.com/websrc/video/video621.mp4
-  banner_title: 保持热爱，奔赴星海。
+  banner_title: 保持热爱，<br>奔赴星海。
   banner_text: About me
 comments: true
 ---
